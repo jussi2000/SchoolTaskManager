@@ -1,3 +1,7 @@
 <Solution>
+  <Project Path="SchoolTaskManagerTAR25.ApplicationServices/SchoolTaskManagerTAR25.ApplicationServices.csproj" />
+  <Project Path="SchoolTaskManagerTAR25.Core/SchoolTaskManagerTAR25.Core.csproj" />
+  <Project Path="SchoolTaskManagerTAR25.Data/SchoolTaskManagerTAR25.Data.csproj" />
+  <Project Path="SchoolTaskManagerTAR25.Tests/SchoolTaskManagerTAR25.Tests.csproj" />
   <Project Path="SchoolTaskManagerTAR25/SchoolTaskManagerTAR25.csproj" />
 </Solution>
