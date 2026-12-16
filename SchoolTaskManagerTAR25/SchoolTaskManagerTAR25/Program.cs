@@ -1,7 +1,17 @@
+using Microsoft.EntityFrameworkCore;
+using SchoolTaskManagerTAR25.ApplicationServices.Services;
+using SchoolTaskManagerTAR25.Core.ServiceInterface;
+using SchoolTaskManagerTAR25.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddScoped<ISchoolTaskServices, SchoolTaskServices>();
+
+builder.Services.AddDbContext<SchoolTaskManagerContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 var app = builder.Build();
 
