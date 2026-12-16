@@ -6,4 +6,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.14" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SchoolTaskManagerTAR25.Core\SchoolTaskManagerTAR25.Core.csproj" />
+    <ProjectReference Include="..\SchoolTaskManagerTAR25.Data\SchoolTaskManagerTAR25.Data.csproj" />
+  </ItemGroup>
+
 </Project>
