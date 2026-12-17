@@ -13,5 +13,6 @@ namespace SchoolTaskManagerTAR25.Core.ServiceInterface
         Task<List<SchoolTask>> GetUpcoming(int days);
         Task<List<SchoolTask>> GetByDeadline(DateTime from, DateTime to);
         Task<List<SchoolTask>> GetBySubject(string subject);
+        Task<List<SchoolTask>> GetAll();
     }
 }

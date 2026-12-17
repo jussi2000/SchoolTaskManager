@@ -134,5 +134,11 @@ namespace SchoolTaskManagerTAR25.ApplicationServices.Services
                 .OrderBy(x => x.Deadline)
                 .ToListAsync();
         }
+        public async Task<List<SchoolTask>> GetAll()
+        {
+            return await _context.SchoolTasks
+                .OrderBy(x => x.Deadline)
+                .ToListAsync();
+        }
     }
 }
