@@ -1,31 +1,135 @@
+css
 html {
-  font-size: 14px;
+    font-size: 14px;
+    background-color: #121212;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+    html {
+        font-size: 16px;
+    }
 }
 
 body {
-  margin-bottom: 60px;
+    background-color: #121212;
+    color: #e4e4e7;
+    margin-bottom: 60px;
+    font-family: 'Segoe UI', sans-serif;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+/* Nuppude fookus */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem #27272a, 0 0 0 0.25rem #6366f1;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+/* Lehe üldine paigutus */
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+/* Vormide kujundus */
+.form-control,
+.form-select {
+    background-color: #27272a;
+    color: #f4f4f5;
+    border: 1px solid #3f3f46;
+    border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #27272a;
+    color: #ffffff;
+    border-color: #6366f1;
+}
+
+/* Placeholder */
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: #a1a1aa;
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+/* Sisestusväljade tekst */
+.form-floating label {
+    color: #a1a1aa;
+}
+
+/* Nupud */
+.btn-primary {
+    background-color: #6366f1;
+    border-color: #6366f1;
+    color: white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+/* Lingid */
+a {
+    color: #818cf8;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #a5b4fc;
+}
+
+/* Tabelid */
+.table {
+    color: #e4e4e7;
+    border-color: #3f3f46;
+}
+
+.table th {
+    background-color: #27272a;
+    color: #a5b4fc;
+}
+
+.table td {
+    background-color: #18181b;
+    color: #e4e4e7;
+}
+
+/* Kaardid */
+.card {
+    background-color: #18181b;
+    color: #e4e4e7;
+    border: 1px solid #3f3f46;
+    border-radius: 12px;
+}
+
+/* Checkbox */
+.form-check-input {
+    background-color: #27272a;
+    border-color: #52525b;
+}
+
+.form-check-input:checked {
+    background-color: #6366f1;
+    border-color: #6366f1;
+}
+
+/* Horisontaaljooned */
+hr {
+    border-color: #3f3f46;
+}
+
+/* Pealkirjad */
+h1, h2, h3, h4, h5, h6 {
+    color: #f4f4f5;
 }
