@@ -1,0 +1,30 @@
+﻿@model SchoolTaskManagerTAR25.Models.SchoolTasks.SchoolTaskDetailsViewModel
+
+@{
+    ViewData["Title"] = "Task details";
+}
+
+<h1>@Model.Title</h1>
+
+<dl class="row">
+    <dt class="col-sm-3">Subject</dt>
+    <dd class="col-sm-9">@Model.Subject</dd>
+
+    <dt class="col-sm-3">Description</dt>
+    <dd class="col-sm-9">@Model.Description</dd>
+
+    <dt class="col-sm-3">Deadline</dt>
+    <dd class="col-sm-9">@Model.Deadline?.ToString("dd.MM.yyyy")</dd>
+
+    <dt class="col-sm-3">Satus</dt>
+    <dd class="col-sm-9">@Model.Status</dd>
+
+    <dt class="col-sm-3">Created</dt>
+    <dd class="col-sm-9">@Model.CreatedAt?.ToString("dd.MM.yyyy HH:mm")</dd>
+
+    <dt class="col-sm-3">Modified</dt>
+    <dd class="col-sm-9">@Model.ModifiedAt?.ToString("dd.MM.yyyy HH:mm")</dd>
+</dl>
+
+<a asp-action="Update" asp-route-id="@Model.Id" class="btn btn-primary">Change</a>
+<a asp-action="Index" class="btn btn-outline-secondary">Back to list</a>
